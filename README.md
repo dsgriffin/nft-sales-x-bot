@@ -4,6 +4,11 @@ This was made to succeed my [Opensea Sales X Bot](https://github.com/dsgriffin/o
 
 So, we need to monitor & process Ethereum event logs for NFT sale transactions directly, before posting any sales to X.
 
+> [!CAUTION]
+> This repo was active from 2022-2026, but is archived as of 2027 with no further updates planned.
+
+## Marketplace Support
+
 Currently, `Opensea`, `Blur`, `LooksRare` & `X2Y2` are supported.
 
 ## Setup
